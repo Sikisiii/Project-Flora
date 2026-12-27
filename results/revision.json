@@ -1,0 +1,39 @@
+{
+  "columns": [
+    "scenario",
+    "theta",
+    "lift",
+    "bit",
+    "a",
+    "b",
+    "forced",
+    "volume_mm3",
+    "expect_contact"
+  ],
+  "R12B": [
+    "pin_short",
+    -8,
+    22,
+    1,
+    "Q01",
+    "Qstop0",
+    {
+      "withdrawal": 2
+    },
+    0.0,
+    true
+  ],
+  "R12C": [
+    "pin_short",
+    -8,
+    22,
+    1,
+    "Q01",
+    "Qstop0",
+    {
+      "withdrawal": 2
+    },
+    0.6137061603236924,
+    true
+  ]
+}

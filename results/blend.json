@@ -1,0 +1,10 @@
+{
+  "scenes": [
+    "Portrait",
+    "Wide"
+  ],
+  "objects": 243,
+  "poses_per_scene": 14,
+  "matrix_error": 8.493661880493164e-07,
+  "visible_world_error": 8.493661880493164e-07
+}

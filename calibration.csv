@@ -1,0 +1,21 @@
+﻿metric,sample,value,serial,plate,material,operator,instrument,evidence,note
+pin_d,1,,,,,,,,P01 diameter
+mouth_d,1,,,,,,,,"Qguide hole test, with 4.00 shaft"
+hinge_play,1,,,,,,,,M06 pivot total play; use precision bushing
+blade_width,1,,,,,,,,M05
+static_half_deg,1,,,,,,,,M01 and M05 static flank location each direction
+blade_play,1,,,,,,,,test arm residual tangential play at R100
+ramp_s21,1,,,,,,,,Q01 at u21.4 and d=0.15
+ramp_s24,1,,,,,,,,Q01 at u24 and d=0.15
+ramp_return,1,,,,,,,,Q01 remaining displacement
+ramp_missing,1,,,,,,,,Q01 no pin
+read_error,1,,,,,,,,L04 final sign centre error
+FS_5_3,1,,,,,,,,FS0-7 at 5.30mm
+FS_4_2,1,,,,,,,,FS0-7 at 4.20mm
+return_11_4,1,,,,,,,,Freturn at 11.40mm
+return_10_3,1,,,,,,,,Freturn at 10.30mm
+flank_moment_Nm,1,,,,,,,,steel coupon only; load over 60 seconds
+slide_force_ratio,1,,,,,,,,Q01 drag divided by min installed return
+hold_60s_deg,1,,,,,,,,"no detectable creep, instrument resolution <=.05"
+drift_deg,1,,,,,,,,"full brake only, strict <"
+reverse_deg,1,,,,,,,,full brake only

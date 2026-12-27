@@ -1,0 +1,34 @@
+Project Flora · ScottWorks · 2026
+
+This repository contains several types of work. Apply the terms below by file.
+The full license texts are in LICENSES.
+
+CERN-OHL-P-2.0 — Hardware design and design data
+  cad/, plates/, calibration.csv, trials.csv and the mechanical geometry in
+  results/, including objects.json, mesh.json, plates.json and 3mf.json.
+  Also covers the Witness-R12C engineering bundle, its design exports, and
+  the mechanical meshes and assembly embodied in Mechanism.blend.
+  Source location: https://github.com/Sikisiii/Project-Flora
+
+MIT — Software
+  All original Python code including the parametric generators in lab/,
+  the motion scripts, verification code and supporting build instructions
+  embedded in source. Generated hardware designs follow the hardware terms.
+
+CC BY 4.0 — Creative and research material
+  Original README, written guides, captions, release notes, rendered stills,
+  GIF, authored scene presentation and keyframes, and original test reports
+  in results/ other than design data identified above.
+  Attribution: Project Flora by ScottWorks, https://github.com/Sikisiii/Project-Flora
+  Include the license link https://creativecommons.org/licenses/by/4.0/
+  and indicate changes.
+
+Excluded
+  The finished MP4 films are distributed for viewing only. This release grants
+  no separate rights to the films, soundtrack, fonts, software dependencies,
+  third-party materials, third-party marks or the ScottWorks brand.
+  License texts retain their original terms. Referenced tools and external
+  component data are not bundled or relicensed.
+
+This is an experimental design supplied without warranty. No operating speed,
+braking performance or physical learning result has been validated.
